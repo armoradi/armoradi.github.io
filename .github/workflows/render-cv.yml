@@ -1,14 +1,7 @@
 name: Render a CV
+# Not run on push: _data/cv.yml uses al-folio fields (label, image, summary) that RenderCV rejects,
+# and the CV PDF on the site is maintained by hand (assets/pdf/Alireza_Moradi_CV.pdf).
 on:
-  push:
-    branches:
-      - main
-      - master
-    paths:
-      - "_data/cv.yml"
-      - "assets/rendercv/design.yaml"
-      - "assets/rendercv/locale.yaml"
-      - "assets/rendercv/settings.yaml"
   workflow_call:
   workflow_dispatch:
 permissions:
