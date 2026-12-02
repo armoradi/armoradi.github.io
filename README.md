@@ -7,7 +7,7 @@ I work on reliable machine learning under uncertainty: conformal prediction, unc
 
 - [CoCoNet](https://github.com/AI4OPT/CoCoNet): conformal prediction with learned convex scores for multi-dimensional uncertainty regions ([paper](https://arxiv.org/abs/2610.24246))
 - [CoCopula](https://github.com/AI4OPT/CoCopula): copula aggregation and context-aware conformal prediction for calibrated renewable energy forecasts ([paper](https://arxiv.org/abs/2602.02583))
-- [Conformal prediction for generative AI](https://github.com/AI4OPT/conformal-prediction-generative-ai): companion repository to the survey *Toward Reliable Generative AI with Conformal Prediction*
+- [Conformal prediction for generative AI](https://github.com/AI4OPT/conformal-prediction-generative-ai): companion repository to the survey _Toward Reliable Generative AI with Conformal Prediction_
 - [TS4PS-RTE7000](https://github.com/AI4OPT/TS4PS-RTE7000): pipeline behind the [RTE7000 dataset](https://huggingface.co/datasets/OpenSynth/rte7000), 5-minute nodal time series for the French transmission grid
 
 [Website](https://armoradi.github.io) · [Google Scholar](https://scholar.google.com/citations?user=Toh2ckgAAAAJ) · [LinkedIn](https://www.linkedin.com/in/armoradi)
