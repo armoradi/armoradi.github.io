@@ -4,13 +4,13 @@ cv:
   email: alirezamoradi@gatech.edu
   location: Atlanta, GA
   image: ""
-  summary: Ph.D. student at Georgia Tech (AI4OPT) working on conformal prediction, uncertainty quantification, and probabilistic forecasting for renewable energy systems.
+  summary: Ph.D. student at Georgia Tech (AI4OPT) working on reliable machine learning under uncertainty (conformal prediction, uncertainty quantification, and probabilistic forecasting), with applications to renewable energy and power systems. Seeking research internships for Summer 2027.
 
   social_networks:
     - network: LinkedIn
       username: armoradi
     - network: GitHub
-      username: amoradi30
+      username: armoradi
 
   sections:
     Education:
@@ -55,6 +55,8 @@ cv:
         highlights:
           - Probabilistic forecasting, conformal prediction, and uncertainty quantification for large-scale energy systems, advised by Prof. Pascal Van Hentenryck.
           - Designed a context-aware conformal prediction method for renewable energy forecasting on large-scale systems (SPP, MISO, ERCOT).
+          - Developed CoCoNet, a conformal method that learns convex conformity scores with input-convex neural networks, giving flexible multi-dimensional prediction regions with finite-sample coverage; open-source PyTorch code on [GitHub](https://github.com/AI4OPT/CoCoNet).
+          - Developed CoCopula, which combines copula-based dependence modeling with context-aware conformal prediction to turn site-level solar forecasts into calibrated fleet-level forecasts; open-source code on [GitHub](https://github.com/AI4OPT/CoCopula).
 
       - company: Sharif University of Technology
         position: Undergraduate Research Assistant
@@ -90,8 +92,11 @@ cv:
 
       - name: Methods
         icon: fa-solid fa-chart-line
-        keywords: "Conformal prediction, quantile regression, deep learning for time series, stochastic optimization, simulation (discrete-event, agent-based, system dynamics)"
+        keywords: "Conformal prediction, quantile regression, input-convex neural networks, copula models, deep learning and LLMs for time series, stochastic optimization, simulation (discrete-event, agent-based, system dynamics)"
 
       - name: Tools
         icon: fa-solid fa-server
-        keywords: "Git, Linux/HPC (Slurm, GPU clusters), Gurobi"
+        keywords: "Git, Linux/HPC (Slurm, GPU clusters), Hugging Face Datasets, Gurobi"
+
+    Referees:
+      - bullet: "Available upon request."

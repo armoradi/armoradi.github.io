@@ -3,5 +3,6 @@ repo_description_lines_max: 2
 github_repos:
   - AI4OPT/CoCoNet
   - AI4OPT/CoCopula
+  - AI4OPT/conformal-prediction-generative-ai
   - AI4OPT/TS4PS-RTE7000
   - armoradi/Forecasting-Electricity-Demand-for-Policies

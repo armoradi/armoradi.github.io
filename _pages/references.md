@@ -3,8 +3,9 @@ layout: page
 permalink: /references/
 title: references
 description: Professional references.
-nav: true
+nav: false
 nav_order: 8
+published: false
 ---
 
 #### Prof. Pascal Van Hentenryck
