@@ -4,7 +4,7 @@ cv:
   email: alirezamoradi@gatech.edu
   location: Atlanta, GA
   image: ""
-  summary: Ph.D. student at Georgia Tech (AI4OPT) working on reliable machine learning under uncertainty (conformal prediction, uncertainty quantification, and probabilistic forecasting), with applications to renewable energy and power systems. Seeking research internships for Summer 2027.
+  summary: "Ph.D. student in Machine Learning at Georgia Tech (AI4OPT). Research interests: uncertainty quantification, conformal prediction, generative AI, uncertainty quantification for large language models (LLMs), and trustworthy AI. Seeking research internships for Summer 2027."
 
   social_networks:
     - network: LinkedIn
@@ -19,21 +19,21 @@ cv:
         url: https://www.gatech.edu/
         area: Machine Learning
         studyType: Ph.D.
-        start_date: 2024-09
+        start_date: 2025
         end_date: present
         highlights:
-          - "Doctoral advisor: Prof. Pascal Van Hentenryck. Graduate Research Assistant, AI4OPT."
-          - "Expected graduation: August 2029. GPA: 3.72 / 4.00"
+          - "Advisor: Prof. Pascal Van Hentenryck. Graduate Research Assistant, AI4OPT."
+          - "Expected graduation: 2029. GPA: 3.72 / 4.00"
 
       - institution: Georgia Institute of Technology
         location: Atlanta, GA
         url: https://www.gatech.edu/
         area: Computer Science
         studyType: M.S.
-        start_date: 2024-09
-        end_date: 2026-08
+        start_date: 2025
+        end_date: 2026
         highlights:
-          - "Degree conferred August 2026. GPA: 3.72 / 4.00"
+          - "GPA: 3.72 / 4.00"
 
       - institution: Sharif University of Technology
         location: Tehran, Iran
@@ -43,14 +43,20 @@ cv:
         start_date: 2019
         end_date: 2024
         highlights:
-          - "Thesis: time series modeling for power system forecasting."
+          - "Thesis: Uncertainty quantification and risk management for time series in power systems."
           - "GPA: 3.76 / 4.00"
+
+    Honors and Awards:
+      - title: First Place, Flash Talk Prize
+        awarder: Summit for AI Institutes Leadership (SAIL), NSF AI Institutes
+        date: 2026
+        summary: 'Awarded at the annual national summit of the NSF-led National Artificial Intelligence Research Institutes, for the talk "Transitioning to Agentic Autonomy".'
 
     Experience:
       - company: AI4OPT, Georgia Institute of Technology
         position: Graduate Research Assistant
         location: Atlanta, GA
-        start_date: 2024-08
+        start_date: 2024-09
         end_date: present
         highlights:
           - Probabilistic forecasting, conformal prediction, and uncertainty quantification for large-scale energy systems, advised by Prof. Pascal Van Hentenryck.
@@ -61,29 +67,22 @@ cv:
       - company: Sharif University of Technology
         position: Undergraduate Research Assistant
         location: Tehran, Iran
-        start_date: 2022-10
+        start_date: 2022-09
         end_date: 2024-06
         highlights:
-          - "Supervisor: Dr. Nafiseh Sedghi."
-          - Uncertainty prediction for time series using quantile regression; developed probabilistic electricity-demand forecasting models with supply-risk analysis (published in Reliability Engineering & System Safety).
-
-      - company: Kharazmi University, Macrosystems Modeling and Simulation Lab
-        position: Research Assistant
-        location: Tehran, Iran
-        start_date: 2022-08
-        end_date: 2023-09
-        highlights:
-          - "Supervisor: Prof. Hamidreza Izadbakhsh."
+          - Developed probabilistic electricity-demand forecasting models using quantile regression and machine learning, with supply-risk analysis (published in [Reliability Engineering & System Safety](https://doi.org/10.1016/j.ress.2026.113305)).
 
     Industry Collaborations:
-      - bullet: "**Réseau de Transport d'Électricité (RTE), France**, TS4PS project (PSERC). Led the reconstruction of multi-year, 5-minute nodal active-power injection time series for the RTE7000 French transmission grid (~7,000 buses) by capacity-proportional disaggregation of public regional data (eco2mix, ENTSO-E). Released the open-source pipeline on [GitHub](https://github.com/AI4OPT/TS4PS-RTE7000) and the dataset (~12.8B rows, 2021–2023) on [Hugging Face](https://huggingface.co/datasets/OpenSynth/rte7000)."
-      - bullet: "**U.S. Vertically Integrated Utility**, solar fleet forecasting. Developed a calibrated probabilistic aggregation framework that turns site-level solar forecasts from heterogeneous third-party providers into reliable fleet-level forecasts, combining copula-based modeling of cross-site dependence with context-aware conformal prediction (CACP) to reach near-nominal coverage with significantly sharper intervals than uncalibrated aggregation."
+      - bullet: "**Réseau de Transport d'Électricité (RTE), France**, TS4PS project (PSERC), Dec 2024 – Dec 2025. Led the reconstruction of multi-year, 5-minute nodal active-power injection time series for the RTE7000 French transmission grid (~7,000 buses) by capacity-proportional disaggregation of public regional data (eco2mix, ENTSO-E). Released the open-source pipeline on [GitHub](https://github.com/AI4OPT/TS4PS-RTE7000) and the dataset (~12.8B rows, 2021–2023) on [Hugging Face](https://huggingface.co/datasets/OpenSynth/rte7000)."
+      - bullet: "**U.S. Vertically Integrated Utility**, Oct 2024 – Nov 2025. Developed a calibrated probabilistic aggregation framework that turns site-level solar forecasts from heterogeneous third-party providers into reliable fleet-level forecasts, where system-level models cannot be trained or maintained. Combined copula-based modeling of cross-site dependence with context-aware conformal prediction (CACP) to correct aggregation-induced miscalibration, reaching near-nominal coverage with significantly sharper intervals than uncalibrated aggregation on large-scale solar data."
 
     Teaching:
       - bullet: "**Instructor, AI for Time Series Forecasting**, Georgia Institute of Technology (Spring 2026 – present). Mentoring an undergraduate team building a generative AI framework that combines market data and financial news for time-series forecasting."
+      - bullet: "**Teaching Assistant, Systems Analysis**, University of Calgary, remote (Jan 2024 – May 2024)."
+      - bullet: "**Teaching Assistant**, Sharif University of Technology (Sep 2020 – Jun 2022). Simulation, Operations Research, Transportation Planning, and Python Programming."
+
+    Leadership Experience:
       - bullet: "**Instructor / Head Instructor, Seth Bonder Camp**, AI4OPT, Georgia Tech (Summer 2025 – Summer 2026). Taught (2025) and led the instructional team (2026) of an AI and data science outreach camp for high school students."
-      - bullet: "**Teaching Assistant, Systems Analysis**, University of Calgary, remote (Jan 2024 – May 2024). Instructor: Prof. Saeid Saidi."
-      - bullet: "**Teaching Assistant**, Sharif University of Technology (Sep 2021 – Jun 2024). Simulation, Operations Research, Transportation Planning, and Python Programming."
 
     Skills:
       - name: Programming
