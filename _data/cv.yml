@@ -19,18 +19,18 @@ cv:
         url: https://www.gatech.edu/
         area: Machine Learning
         studyType: Ph.D.
-        start_date: 2025
+        start_date: 2024
         end_date: present
         highlights:
           - "Advisor: Prof. Pascal Van Hentenryck. Graduate Research Assistant, AI4OPT."
-          - "Expected graduation: 2029. GPA: 3.72 / 4.00"
+          - "Expected graduation: 2028. GPA: 3.72 / 4.00"
 
       - institution: Georgia Institute of Technology
         location: Atlanta, GA
         url: https://www.gatech.edu/
         area: Computer Science
         studyType: M.S.
-        start_date: 2025
+        start_date: 2024
         end_date: 2026
         highlights:
           - "GPA: 3.72 / 4.00"
