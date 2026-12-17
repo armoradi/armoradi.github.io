@@ -101,8 +101,9 @@
 
   // ---------------------------------------------------------------- drawing
   function colors() {
-    const cs = getComputedStyle(document.body);
-    return { text: cs.color || "#333", line: "rgba(128,128,128,0.35)" };
+    // read the theme variables: the computed body colour is still fading when the theme has just changed
+    const cs = getComputedStyle(document.documentElement);
+    return { text: cs.getPropertyValue("--global-text-color").trim() || "#333", line: "rgba(128,128,128,0.35)" };
   }
 
   function polyArea(p) {
@@ -268,4 +269,9 @@
   $("cc-all").onchange = (e) => { state.all = e.target.checked; draw(); };
   new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   reset();
+
+  // The site's theme switch also runs its own Plotly handler. That handler only understands charts written as
+  // markdown code blocks and stops the light/dark switch with an error on this chart, so switch it off here:
+  // the demo recolours its chart itself (observer above).
+  if (typeof setPlotlyTheme !== "undefined") setPlotlyTheme = () => {};
 })();

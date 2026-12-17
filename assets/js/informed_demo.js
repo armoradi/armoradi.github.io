@@ -36,8 +36,9 @@
 
   function theme() {
     const dark = document.documentElement.getAttribute("data-theme") === "dark";
-    const cs = getComputedStyle(document.body);
-    return { text: cs.color || "#333", grid: "rgba(128,128,128,0.18)", series: dark ? SERIES.dark : SERIES.light };
+    // read the theme variables: the computed body colour is still fading when the theme has just changed
+    const cs = getComputedStyle(document.documentElement);
+    return { text: cs.getPropertyValue("--global-text-color").trim() || "#333", bg: cs.getPropertyValue("--global-bg-color").trim() || "#fff", grid: "rgba(128,128,128,0.18)", series: dark ? SERIES.dark : SERIES.light };
   }
 
   // The prompts exactly as the paper's code builds them; the middle of the history is folded for display.
@@ -97,7 +98,7 @@
     Plotly.react($("if-plot"), traces, {
       margin: { l: 56, r: 12, t: 8, b: 40 }, paper_bgcolor: "rgba(0,0,0,0)", plot_bgcolor: "rgba(0,0,0,0)",
       font: { color: t.text, size: 12 }, hovermode: "x unified",
-      hoverlabel: { bgcolor: getComputedStyle(document.body).backgroundColor, font: { color: t.text } },
+      hoverlabel: { bgcolor: t.bg, font: { color: t.text } },
       xaxis: { gridcolor: t.grid, zeroline: false, hoverformat: "%B %Y" },
       yaxis: { title: { text: "Monthly passengers (thousands)" }, gridcolor: t.grid, zeroline: false },
       legend: { orientation: "h", x: 0, y: 1.02, yanchor: "bottom", font: { size: 11 } },
@@ -152,4 +153,9 @@
 
   fetch(root.dataset.base + "air_passengers.json").then((r) => r.json()).then((d) => { data = d; render(); });
   new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+  // The site's theme switch also runs its own Plotly handler. That handler only understands charts written as
+  // markdown code blocks and stops the light/dark switch with an error on this chart, so switch it off here:
+  // the demo recolours its chart itself (observer above).
+  if (typeof setPlotlyTheme !== "undefined") setPlotlyTheme = () => {};
 })();
