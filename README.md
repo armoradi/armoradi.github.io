@@ -5,7 +5,7 @@ I work on reliable machine learning under uncertainty: conformal prediction, unc
 
 **Research code**
 
-- [CoCoNet](https://github.com/AI4OPT/CoCoNet): conformal prediction with learned convex scores for multi-dimensional uncertainty regions ([paper](https://arxiv.org/abs/2610.24246))
+- [CoCoNet](https://github.com/AI4OPT/CoCoNet): conformal prediction with learned convex scores for multi-dimensional uncertainty regions (ICLR 2027, [paper](https://arxiv.org/abs/2610.24246))
 - [CoCopula](https://github.com/AI4OPT/CoCopula): copula aggregation and context-aware conformal prediction for calibrated renewable energy forecasts ([paper](https://arxiv.org/abs/2602.02583))
 - [Conformal prediction for generative AI](https://github.com/AI4OPT/conformal-prediction-generative-ai): companion repository to the survey _Toward Reliable Generative AI with Conformal Prediction_
 - [TS4PS-RTE7000](https://github.com/AI4OPT/TS4PS-RTE7000): pipeline behind the [RTE7000 dataset](https://huggingface.co/datasets/OpenSynth/rte7000), 5-minute nodal time series for the French transmission grid

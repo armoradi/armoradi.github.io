@@ -55,7 +55,7 @@ nav: false
     <sup>2</sup>School of Electrical and Computer Engineering, Georgia Tech<br>
     <sup>3</sup>NSF AI Institute for Advances in Optimization (AI4OPT)
   </div>
-  <div class="cc-venue">Preprint · under review · 2026</div>
+  <div class="cc-venue">ICLR · 2027</div>
   <div class="cc-links">
     <a href="https://arxiv.org/abs/2610.24246"><i class="ai ai-arxiv"></i> arXiv</a>
     <a href="https://arxiv.org/pdf/2610.24246"><i class="fa-solid fa-file-pdf"></i> PDF</a>
@@ -172,11 +172,11 @@ nav: false
 
 <div class="cc-bib">
 <button type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText); this.textContent='Copied';">Copy</button>
-<pre>@article{moradi2026coconet,
-  title   = {CoCoNet: Convex Conformal Network for Multi-Dimensional Uncertainty Regions},
-  author  = {Moradi, Alireza and Bruys, Thomas and Van Hentenryck, Pascal and Zandehshahvar, Reza},
-  journal = {arXiv preprint arXiv:2610.24246},
-  year    = {2026}
+<pre>@inproceedings{moradi2027coconet,
+  title     = {CoCoNet: Convex Conformal Network for Multi-Dimensional Uncertainty Regions},
+  author    = {Moradi, Alireza and Bruys, Thomas and Van Hentenryck, Pascal and Zandehshahvar, Reza},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }</pre>
 </div>
 

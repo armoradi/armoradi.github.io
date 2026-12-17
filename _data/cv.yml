@@ -61,7 +61,7 @@ cv:
         highlights:
           - Probabilistic forecasting, conformal prediction, and uncertainty quantification for large-scale energy systems, advised by Prof. Pascal Van Hentenryck.
           - Designed a context-aware conformal prediction method for renewable energy forecasting on large-scale systems (SPP, MISO, ERCOT).
-          - Developed CoCoNet, a conformal method that learns convex conformity scores with input-convex neural networks, giving flexible multi-dimensional prediction regions with finite-sample coverage; open-source PyTorch code on [GitHub](https://github.com/AI4OPT/CoCoNet).
+          - Developed CoCoNet (ICLR 2027), a conformal method that learns convex conformity scores with input-convex neural networks, giving flexible multi-dimensional prediction regions with finite-sample coverage; open-source PyTorch code on [GitHub](https://github.com/AI4OPT/CoCoNet).
           - Developed CoCopula, which combines copula-based dependence modeling with context-aware conformal prediction to turn site-level solar forecasts into calibrated fleet-level forecasts; open-source code on [GitHub](https://github.com/AI4OPT/CoCopula).
 
       - company: Sharif University of Technology
