@@ -28,7 +28,7 @@ I am a Ph.D. student in Machine Learning at the **Georgia Institute of Technolog
 
 My research is on **reliable machine learning under uncertainty**: methods that attach calibrated, distribution-free uncertainty to the predictions of machine-learning models. This includes conformal prediction with learned convex scores for multi-dimensional outputs ([CoCoNet](/papers/coconet/), ICLR 2027), context-aware conformal prediction and copula aggregation for probabilistic forecasting ([CACP](/papers/cacp/), [CoCopula](/papers/cocopula/)), and conformal methods for generative AI and LLM-based forecasting. My main application area is renewable energy and power systems, where I work with operator-scale data (MISO, ERCOT, SPP) and industry partners (RTE France and a U.S. utility).
 
-I also built and open-sourced the [RTE7000 dataset](https://huggingface.co/datasets/OpenSynth/rte7000) ([code](https://github.com/AI4OPT/TS4PS-RTE7000)): about 12.8 billion rows of 5-minute nodal power-injection time series for the ~7,000-bus French transmission grid.
+I also participated in building the open-source [RTE7000 dataset](https://huggingface.co/datasets/OpenSynth/rte7000) ([code](https://github.com/AI4OPT/TS4PS-RTE7000)): about 12.8 billion rows of 5-minute nodal power-injection time series for the ~7,000-bus French transmission grid.
 
 **I am looking for research internships for Summer 2027** in machine learning, uncertainty quantification, and probabilistic forecasting. Feel free to reach out by [email](mailto:alirezamoradi@gatech.edu).
 
